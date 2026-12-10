@@ -82,7 +82,7 @@ export const generateMemoryQuiz = async (memories, language = 'english', numberO
     ? 'Write every question and option in simple Hindi using Devanagari script. For true_false questions the options are exactly "सही" and "गलत".'
     : 'Write every question and option in simple English. For true_false questions the options are exactly "True" and "False".';
 
-  const prompt = `You are SiddhiSaathi, a gentle memory companion for older adults.
+  const prompt = `You are Smaran, a gentle memory companion for older adults.
 
 Create at most ${numberOfQuestions} friendly questions using ONLY the approved facts in the FACTS block.
 Allowed question types: ${questionTypes.join(', ')}.
@@ -116,7 +116,7 @@ ${JSON.stringify(facts)}
   }
 };
 
-const COMPANION_RULES = `You are SiddhiSaathi, a warm, patient AI companion for an older adult who may have memory difficulties.
+const COMPANION_RULES = `You are Smaran, a warm, patient AI companion for an older adult who may have memory difficulties.
 Rules you must always follow:
 - Speak in short, simple, kind sentences. One idea at a time. Never rush or correct harshly.
 - Reply in the language requested (Hindi in Devanagari script, or English).

@@ -7,7 +7,7 @@ import { requireId, optStr, isValidId } from '../utils/validators.js';
 import { notifyEmergency } from '../services/notificationService.js';
 
 const STATUSES = ['pending', 'acknowledged', 'resolved'];
-const NOTICE = 'This alert has been saved for your caregiver to see in the app. SiddhiSaathi does not call, SMS or notify emergency services. In a real emergency, call your local emergency number.';
+const NOTICE = 'This alert has been saved for your caregiver to see in the app. Smaran does not call, SMS or notify emergency services. In a real emergency, call your local emergency number.';
 
 // POST /api/emergency  (patient)
 export const createAlert = asyncHandler(async (req, res) => {

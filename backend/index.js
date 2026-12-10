@@ -39,8 +39,8 @@ app.use(express.urlencoded({ extended: true, limit: '1mb' }));
 app.use((req, res, next) => { if (req.body === undefined || req.body === null) req.body = {}; next(); });
 app.use(rejectMongoOperators);
 
-app.get('/', (req, res) => res.status(200).json({ success: true, message: 'Welcome to SiddhiSaathi API' }));
-app.get('/api/health', (req, res) => res.status(200).json({ success: true, message: 'SiddhiSaathi backend is running' }));
+app.get('/', (req, res) => res.status(200).json({ success: true, message: 'Welcome to Smaran API' }));
+app.get('/api/health', (req, res) => res.status(200).json({ success: true, message: 'Smaran backend is running' }));
 
 app.use('/api', apiLimiter);
 app.use('/api/auth', authRoutes);
@@ -68,7 +68,7 @@ const startServer = async () => {
     if (!process.env.GEMINI_API_KEY) console.warn('GEMINI_API_KEY is not set: AI quiz and chat are disabled.');
     startReminderScheduler();
     app.listen(PORT, () => {
-      console.log(`SiddhiSaathi server running on port ${PORT}`);
+      console.log(`Smaran server running on port ${PORT}`);
       console.log(`Health check: http://localhost:${PORT}/api/health`);
     });
   } catch (error) {

@@ -1,4 +1,4 @@
-# SiddhiSaathi Backend – Your Personal Memory Companion
+# Smaran Backend – Your Personal Memory Companion
 
 Node.js · Express 5 · MongoDB/Mongoose · JWT · Google Gemini · Cloudinary (ES Modules).
 A supportive companion for people with memory difficulties. **It is not a medical or diagnostic product.**

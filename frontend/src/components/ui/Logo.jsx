@@ -7,7 +7,7 @@ export default function Logo({ to = '/', light = false }) {
       <span className={`flex h-10 w-10 items-center justify-center rounded-2xl ${light ? 'bg-white/20' : 'bg-brand-700'} text-white`}>
         <Heart className="h-5 w-5 fill-current" aria-hidden="true" />
       </span>
-      SiddhiSaathi
+      Smaran
     </Link>
   )
 }

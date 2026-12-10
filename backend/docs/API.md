@@ -1,4 +1,4 @@
-# SiddhiSaathi API Reference
+# Smaran API Reference
 
 Base URL: `http://localhost:8080`. Send JSON (`Content-Type: application/json`).
 Private routes need `Authorization: Bearer <token>`.

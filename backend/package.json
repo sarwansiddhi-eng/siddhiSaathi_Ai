@@ -1,7 +1,7 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "SiddhiSaathi - Your Personal Memory Companion (backend API)",
+  "description": "Smaran - Your Personal Memory Companion (backend API)",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",

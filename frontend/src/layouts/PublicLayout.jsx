@@ -65,7 +65,7 @@ function Footer() {
         </div>
         <p className="text-sm text-brand-100">{t('pub.disclaimer')}</p>
       </div>
-      <div className="border-t border-white/10 py-4 text-center text-sm text-brand-100">© {new Date().getFullYear()} SiddhiSaathi</div>
+      <div className="border-t border-white/10 py-4 text-center text-sm text-brand-100">© {new Date().getFullYear()} Smaran</div>
     </footer>
   )
 }

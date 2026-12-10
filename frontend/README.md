@@ -1,4 +1,4 @@
-# SiddhiSaathi – Frontend
+# Smaran – Frontend
 
 React 19 + Vite + Tailwind CSS 4 + React Router 7 + Axios. English and Hindi. Two roles: **Patient** and **Caregiver**.
 

@@ -13,7 +13,7 @@ export default function Contact() {
 
   const submit = (e) => {
     e.preventDefault()
-    const subject = encodeURIComponent(`SiddhiSaathi – ${form.name}`)
+    const subject = encodeURIComponent(`Smaran – ${form.name}`)
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${encodeURIComponent(form.message)}`
   }
 
