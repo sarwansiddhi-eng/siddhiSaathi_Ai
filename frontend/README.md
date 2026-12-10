@@ -12,8 +12,8 @@ npm run dev               # http://localhost:5173
 
 ## Connect to the backend
 1. In `backend/.env` set `CLIENT_URL=http://localhost:5173` (CORS) and start it (`npm start` / `npm run dev`).
-2. **Port:** the frontend API URL defaults to the backend's `PORT=8080`. If you change the backend's `PORT`, set
-   `VITE_API_URL` in `frontend/.env` to the matching API URL (including `/api`).
+2. **Port:** the backend defaults to `PORT=8080`, but `.env.example` here uses `http://localhost:5000/api` as requested.
+   Either set `PORT=5000` in the backend `.env`, or set `VITE_API_URL=http://localhost:8080/api`.
 3. The backend needs MongoDB and `JWT_SECRET` (32+ chars). `GEMINI_API_KEY` is needed for AI chat and AI quizzes and
    `CLOUDINARY_*` for photo uploads – these stay on the server only; the frontend never sees them.
 
